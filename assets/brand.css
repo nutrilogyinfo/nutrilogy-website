@@ -1,0 +1,14 @@
+/* Nutrilogy brand tokens: olive leaf on aubergine ink, over Terrazzo's scale */
+:root {
+  --color-paper: #F5F5EE; --color-paper-2: #ECECE1; --color-paper-3: #DDDDCE;
+  --color-plate: #FFFFFF;
+  --color-ink: #22161F; --color-ink-2: #43363F; --color-muted: #6A5F67;
+  --color-rule: #CFCFC0;
+  --color-accent: #5F7A16; --color-accent-deep: #4A5F10; --color-accent-soft: #E3EBC4; --color-accent-ink: #FFFFFF;
+  --color-focus: #4A5F10; --color-error: #B3261E;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 0; --radius-btn: 6px;
+  --tracking-display: -0.022em; --display-weight: 700;
+}
